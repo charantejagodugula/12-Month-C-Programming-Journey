@@ -1,0 +1,25 @@
+# Month 01: Student Record Management System
+
+My first project in the 12-month C programming journey.
+
+## Features
+- Add student records
+- Display student details
+- Search students
+- Update student information
+- Delete student records
+- Sort students by marks
+- Calculate class average
+- Save records using binary files
+
+## Technologies Used
+- C Programming
+- Structures
+- Pointers
+- Dynamic Memory Allocation
+- File Handling
+- Searching and Sorting
+
+## Learning Outcome
+Learned how to combine different C programming concepts
+to develop a practical application.
