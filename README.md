@@ -1,2 +1,2 @@
 # 12-Month-C-Programming-Journey
-Monthly one project 
+Month-01-Student-Management/README.md
